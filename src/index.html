@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpack Weather App</title>
+</head>
+<body>
+    <h1>Check weather of any location in the world</h1>
+    <form id="weather-form">
+        <input type="text" id="location-input" placeholder="Enter location..." required>
+        <button type="submit">Get Weather</button>
+    </form>
+
+    <div class="weather-card" id="weather-card">
+        <img id="weather-icon" src="" alt="icon">
+        <h2 id="city-name"></h2>
+        <p id="conditions-text"></p>
+        <div class="temp-section">
+            <span id="temp-value">--</span>
+            <button type="button" id="toggle-btn">Switch to °C</button>
+        </div>
+        <p id="wind-dir"></p>
+        <p id="wind-speed"></p>
+    </div>
+</body>
+</html>
